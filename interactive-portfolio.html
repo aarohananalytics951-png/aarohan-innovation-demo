@@ -20,6 +20,8 @@ function load(){if(!synth)return;const old=voices.value;voices.replaceChildren(n
   if (sample) {
     const version = playbackVersion;
     recording.src = sample.url;
+    recording.playbackRate = 0.85;
+    if ('preservesPitch' in recording) recording.preservesPitch = true;
     status.textContent = sample.label;
     recording.play().catch(() => {
       if (playbackVersion === version) status.textContent = 'Recording could not play. Tap Replay voice to try again.';
@@ -28,7 +30,7 @@ function load(){if(!synth)return;const old=voices.value;voices.replaceChildren(n
   }
   if (!synth) return;
   status.textContent = 'Browser narration';
-const u=new SpeechSynthesisUtterance(data[selected][1]+'. '+data[selected][2]+' Here is how this can benefit your business. '+benefits[selected].join('. ')+'.');u.lang='en-IN';u.rate=.93;const v=synth.getVoices().find(v=>v.voiceURI===voices.value);if(v)u.voice=v;const version=playbackVersion;u.onerror=()=>{if(playbackVersion===version)status.textContent='Voice unavailable on this device. Try another English voice.'};synth.speak(u)}function select(i){selected=(i+data.length)%data.length;sampleIndex=0;run=false;angle=-selected*2*Math.PI/data.length;play.textContent='Resume';detail.replaceChildren();const h=document.createElement('h2');h.textContent=data[selected][1];const p=document.createElement('p');p.textContent=data[selected][2];const bh=document.createElement('h3');bh.textContent='Benefits for your business';bh.style.color='#75edff';const ul=document.createElement('ul');ul.style.cssText='text-align:left;line-height:1.8;max-width:480px;margin:auto';benefits[selected].forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.append(li)});const tag=document.createElement('p');tag.textContent=/planned|roadmap|in development/i.test(data[selected][2])?'VISION 2027 — Roadmap / in development':'SERVICE SHOWCASE — Demo';tag.style.cssText='color:#75edff;font-size:12px;letter-spacing:1px';detail.append(tag,h,p,bh,ul);
+const u=new SpeechSynthesisUtterance(data[selected][1]+'.  '+data[selected][2]+'  Benefits for your business.  '+benefits[selected].join('.  ')+'.');u.lang='en-IN';u.rate=.78;u.pitch=1;const v=synth.getVoices().find(v=>v.voiceURI===voices.value);if(v)u.voice=v;const version=playbackVersion;u.onerror=()=>{if(playbackVersion===version)status.textContent='Voice unavailable on this device. Try another English voice.'};synth.speak(u)}function select(i){selected=(i+data.length)%data.length;sampleIndex=0;run=false;angle=-selected*2*Math.PI/data.length;play.textContent='Resume';detail.replaceChildren();const h=document.createElement('h2');h.textContent=data[selected][1];const p=document.createElement('p');p.textContent=data[selected][2];const bh=document.createElement('h3');bh.textContent='Benefits for your business';bh.style.color='#75edff';const ul=document.createElement('ul');ul.style.cssText='text-align:left;line-height:1.8;max-width:480px;margin:auto';benefits[selected].forEach(x=>{const li=document.createElement('li');li.textContent=x;ul.append(li)});const tag=document.createElement('p');tag.textContent=/planned|roadmap|in development/i.test(data[selected][2])?'VISION 2027 — Roadmap / in development':'SERVICE SHOWCASE — Demo';tag.style.cssText='color:#75edff;font-size:12px;letter-spacing:1px';detail.append(tag,h,p,bh,ul);
 if (data[selected][1] === 'AI Voice Agent') {
   const controls = document.createElement('div');
   controls.className = 'controls';
