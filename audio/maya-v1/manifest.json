@@ -1,0 +1,240 @@
+[
+  {
+    "file": "ai-voice-agent-maya-en.mp3",
+    "text": "Aarohi is our AI voice assistant prototype. Explore natural speech for customer enquiries, service explanations, and lead capture.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 75501
+  },
+  {
+    "file": "ai-voice-agent-arjun-en.mp3",
+    "text": "Aarohi is our AI voice assistant prototype. Explore natural speech for customer enquiries, service explanations, and lead capture.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 64365
+  },
+  {
+    "file": "whatsapp-maya-en.mp3",
+    "text": "WhatsApp automation helps businesses respond to enquiries, share product information, and manage customer follow-ups.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 66477
+  },
+  {
+    "file": "whatsapp-arjun-en.mp3",
+    "text": "WhatsApp automation helps businesses respond to enquiries, share product information, and manage customer follow-ups.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 55533
+  },
+  {
+    "file": "crm-maya-en.mp3",
+    "text": "Our advanced CRM helps you manage customer records, leads, quotations, and sales reports in one central dashboard.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 71277
+  },
+  {
+    "file": "crm-arjun-en.mp3",
+    "text": "Our advanced CRM helps you manage customer records, leads, quotations, and sales reports in one central dashboard.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 63213
+  },
+  {
+    "file": "sales-agent-maya-en.mp3",
+    "text": "Our planned AI sales assistant will help qualify leads, coordinate follow-ups, and arrange meetings.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 60333
+  },
+  {
+    "file": "sales-agent-arjun-en.mp3",
+    "text": "Our planned AI sales assistant will help qualify leads, coordinate follow-ups, and arrange meetings.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 55341
+  },
+  {
+    "file": "seo-maya-en.mp3",
+    "text": "Our search engine optimization services include website audits, keyword research, and technical SEO to improve online visibility.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 76077
+  },
+  {
+    "file": "seo-arjun-en.mp3",
+    "text": "Our search engine optimization services include website audits, keyword research, and technical SEO to improve online visibility.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 66477
+  },
+  {
+    "file": "voice-engine-maya-en.mp3",
+    "text": "Our voice engine prototype supports Gujarati, Hindi, and English. Listen to Maya female and Arjun male voice samples. Commercial API hosting is in development.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 97389
+  },
+  {
+    "file": "voice-engine-arjun-en.mp3",
+    "text": "Our voice engine prototype supports Gujarati, Hindi, and English. Listen to Maya female and Arjun male voice samples. Commercial API hosting is in development.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 86637
+  },
+  {
+    "file": "rpa-maya-en.mp3",
+    "text": "Our planned robotic process automation solutions aim to reduce repetitive manual work and improve business reporting.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 70125
+  },
+  {
+    "file": "rpa-arjun-en.mp3",
+    "text": "Our planned robotic process automation solutions aim to reduce repetitive manual work and improve business reporting.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 58029
+  },
+  {
+    "file": "chatbot-maya-en.mp3",
+    "text": "Our AI chatbot solutions help customers find product information, get answers, and submit service enquiries.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 71277
+  },
+  {
+    "file": "chatbot-arjun-en.mp3",
+    "text": "Our AI chatbot solutions help customers find product information, get answers, and submit service enquiries.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 61485
+  },
+  {
+    "file": "support-maya-en.mp3",
+    "text": "Our planned AI customer support centre will organize tickets, customer complaints, attachments, and status updates.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 66477
+  },
+  {
+    "file": "support-arjun-en.mp3",
+    "text": "Our planned AI customer support centre will organize tickets, customer complaints, attachments, and status updates.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 57261
+  },
+  {
+    "file": "remote-agent-maya-en.mp3",
+    "text": "Our planned remote voice agent manager will help businesses configure, monitor, and manage voice assistants.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 59757
+  },
+  {
+    "file": "remote-agent-arjun-en.mp3",
+    "text": "Our planned remote voice agent manager will help businesses configure, monitor, and manage voice assistants.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 52077
+  },
+  {
+    "file": "translation-maya-en.mp3",
+    "text": "Our live language translation research aims to support Gujarati, Hindi, and English in meetings and voice conversations.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 70701
+  },
+  {
+    "file": "translation-arjun-en.mp3",
+    "text": "Our live language translation research aims to support Gujarati, Hindi, and English in meetings and voice conversations.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 66477
+  },
+  {
+    "file": "campaign-maya-en.mp3",
+    "text": "Our planned AI campaign manager will organize authorized outreach, customer follow-ups, and campaign reporting.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 63981
+  },
+  {
+    "file": "campaign-arjun-en.mp3",
+    "text": "Our planned AI campaign manager will organize authorized outreach, customer follow-ups, and campaign reporting.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 52653
+  },
+  {
+    "file": "billing-maya-en.mp3",
+    "text": "Our smart billing roadmap includes quotations, invoices, and billing workflows to simplify business records.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 67053
+  },
+  {
+    "file": "billing-arjun-en.mp3",
+    "text": "Our smart billing roadmap includes quotations, invoices, and billing workflows to simplify business records.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 58797
+  },
+  {
+    "file": "digital-card-maya-en.mp3",
+    "text": "Our digital visiting card concept helps businesses share their profile and contact details with a convenient QR code.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 65709
+  },
+  {
+    "file": "digital-card-arjun-en.mp3",
+    "text": "Our digital visiting card concept helps businesses share their profile and contact details with a convenient QR code.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 53997
+  },
+  {
+    "file": "industry-maya-en.mp3",
+    "text": "Our industry-specific AI solutions roadmap covers manufacturing, retail, healthcare administration, and other business workflows.",
+    "language": "en",
+    "voice": "Nivedita",
+    "bytes": 79149
+  },
+  {
+    "file": "industry-arjun-en.mp3",
+    "text": "Our industry-specific AI solutions roadmap covers manufacturing, retail, healthcare administration, and other business workflows.",
+    "language": "en",
+    "voice": "Siddhant",
+    "bytes": 63981
+  },
+  {
+    "file": "voice-engine-maya-gu.mp3",
+    "text": "નમસ્તે, આરોહણ એ આઈ વર્લ્ડમાં આપનું સ્વાગત છે. અમારી વોઇસ એન્જિન ગુજરાતી, હિન્દી અને અંગ્રેજી ભાષામાં કાર્ય કરે છે.",
+    "language": "gu",
+    "voice": "Vaidehi",
+    "bytes": 70701
+  },
+  {
+    "file": "voice-engine-arjun-gu.mp3",
+    "text": "નમસ્તે, આરોહણ એ આઈ વર્લ્ડમાં આપનું સ્વાગત છે. અમારી વોઇસ એન્જિન ગુજરાતી, હિન્દી અને અંગ્રેજી ભાષામાં કાર્ય કરે છે.",
+    "language": "gu",
+    "voice": "Siddhant",
+    "bytes": 70317
+  },
+  {
+    "file": "voice-engine-maya-hi.mp3",
+    "text": "नमस्ते, आरोहण ए आई वर्ल्ड में आपका स्वागत है। हमारा वॉइस इंजन गुजराती, हिंदी और अंग्रेजी में काम करता है।",
+    "language": "hi",
+    "voice": "Nivedita",
+    "bytes": 80493
+  },
+  {
+    "file": "voice-engine-arjun-hi.mp3",
+    "text": "नमस्ते, आरोहण ए आई वर्ल्ड में आपका स्वागत है। हमारा वॉइस इंजन गुजराती, हिंदी और अंग्रेजी में काम करता है।",
+    "language": "hi",
+    "voice": "Siddhant",
+    "bytes": 66477
+  }
+]
